@@ -72,11 +72,11 @@
 ### Latest Projects
 
 <!-- PROJECTS_START -->
+- [VIctory-NVIDIA](https://github.com/shrx404/VIctory-NVIDIA) — Unknown — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
+- [CGBJ-cool_fox](https://github.com/shrx404/CGBJ-cool_fox) — Unknown — cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV
 - [hindsight](https://github.com/shrx404/hindsight) — Unknown — Hindsight: Agent Memory That Learns
 - [audit-agent](https://github.com/shrx404/audit-agent) — TypeScript — AI compliance & audit co-pilot with real memory — recalls past findings, detects recurring gaps, and predicts audit risk using Hindsight vector memory.
 - [Loyal-Knight](https://github.com/shrx404/Loyal-Knight) — TypeScript — Real-time, offline API key and secret leak prevention for VS Code.
-- [buy-or-wait-financial-agent](https://github.com/shrx404/buy-or-wait-financial-agent) — Python — Solution for HackerRank Orchestrate 2026. An AI agent that rebuilds a user's financial state, resolves conflicting transactions, and dynamically adjusts spending to recommend the best payment plans.
-- [JurisFlow-api](https://github.com/shrx404/JurisFlow-api) — Python — FastAPI inference service predicting procedural stagnation and delays in Indian NI-138 court cases using a CatBoost classifier.
 <!-- PROJECTS_END -->
 
-\_Last updated: <!-- LAST_UPDATED --> Sun Nov 29 06:59:03 UTC 2026
+\_Last updated: <!-- LAST_UPDATED --> Sun Dec 06 07:04:41 UTC 2026
