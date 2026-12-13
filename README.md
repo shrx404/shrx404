@@ -72,11 +72,11 @@
 ### Latest Projects
 
 <!-- PROJECTS_START -->
+- [CNF-larp-Leonida](https://github.com/shrx404/CNF-larp-Leonida) — HLSL — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
 - [VIctory-NVIDIA](https://github.com/shrx404/VIctory-NVIDIA) — Unknown — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 - [CGBJ-cool_fox](https://github.com/shrx404/CGBJ-cool_fox) — Unknown — cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV
 - [hindsight](https://github.com/shrx404/hindsight) — Unknown — Hindsight: Agent Memory That Learns
 - [audit-agent](https://github.com/shrx404/audit-agent) — TypeScript — AI compliance & audit co-pilot with real memory — recalls past findings, detects recurring gaps, and predicts audit risk using Hindsight vector memory.
-- [Loyal-Knight](https://github.com/shrx404/Loyal-Knight) — TypeScript — Real-time, offline API key and secret leak prevention for VS Code.
 <!-- PROJECTS_END -->
 
-\_Last updated: <!-- LAST_UPDATED --> Sun Dec 06 07:04:41 UTC 2026
+\_Last updated: <!-- LAST_UPDATED --> Sun Dec 13 13:00:43 UTC 2026
